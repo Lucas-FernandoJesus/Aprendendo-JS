@@ -26,15 +26,39 @@
 // const x = null
 // const y = undefined
 
-//Listas
-const lista = [1, 'Lucas', true, null];
-console.log(lista);
+// //Listas
+// const lista = [1, 'Lucas', true, null];
+// console.log(lista);
 
-lista.push('Sebastian'); //adiciona no final da lista
-lista.unshift('Maria'); //adiciona ao primeiro item da lista
-lista.pop(); //remove o ultimo item da lista
-console.log(lista);
+// lista.push('Sebastian'); //adiciona no final da lista
+// lista.unshift('Maria'); //adiciona ao primeiro item da lista
+// lista.pop(); //remove o ultimo item da lista
+// console.log(lista);
 
-//verifica se é array
-const listaIsArrays = Array.isArray(lista);
-console.log(listaIsArrays); 
+// //verifica se é array
+// const listaIsArrays = Array.isArray(lista);
+// console.log(listaIsArrays);
+
+
+// Aula 04 - MAP / FILTER / REDUCE
+
+// const numbers = [1, 2, 3, 4, 5];
+// const numbersMultipliedByTwo = numbers.map(function (number) {
+//   return number * 2;
+// })
+
+// console.log(numbersMultipliedByTwo);
+
+const ages = [18, 22, 15, 30, 25];
+
+// const evenAges = ages.filter(function (ages) {
+//   return ages % 2 == 0;
+// })
+
+// console.log(evenAges);
+
+const sumAges = ages.reduce(function (ages, accumulator) {
+  return accumulator + ages
+}, 0)
+
+console.log(sumAges);
